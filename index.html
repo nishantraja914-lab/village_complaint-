@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Village Complaint Portal | Home</title>
+    <link rel="icon" href="icon.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <img src="icon.jpg" alt="Logo" class="logo-img">
+                Gram Shikayat
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="complaint.html">File Complaint</a></li>
+                <li><a href="track.html">Track Complaints</a></li>
+                <li><a href="contact.html">Contact Sarpanch</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Village Complaint Portal</h1>
+                <p>Register your civic problems directly to the Sarpanch. Quick, easy, and digital.</p>
+                <a href="complaint.html" class="btn btn-primary">File Complaint Now</a>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Complaints</h3>
+                    <div class="number" id="statTotal">0</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Resolved</h3>
+                    <div class="number" id="statResolved">0</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Pending</h3>
+                    <div class="number" id="statPending">0</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 class="section-title">Complaint Categories</h2>
+            <div class="grid-2col">
+                <div class="card">
+                    <h3>💧 Water Supply</h3>
+                    <p>Issues with drinking water, pipeline leaks, or handpumps.</p>
+                </div>
+                <div class="card">
+                    <h3>⚡ Electricity</h3>
+                    <p>Power cuts, broken poles, or street light issues.</p>
+                </div>
+                <div class="card">
+                    <h3>🛣️ Road & Transport</h3>
+                    <p>Potholes, broken village roads, or blocked pathways.</p>
+                </div>
+                <div class="card">
+                    <h3>🧹 Sanitation & Waste</h3>
+                    <p>Garbage collection, drainage blocks, or public toilet issues.</p>
+                </div>
+                <div class="card">
+                    <h3>🏥 Health & Medical</h3>
+                    <p>Primary health centre issues or emergency medical needs.</p>
+                </div>
+                <div class="card">
+                    <h3>🏫 Education</h3>
+                    <p>Village school infrastructure or teacher availability.</p>
+                </div>
+                <div class="card">
+                    <h3>🌾 Agriculture</h3>
+                    <p>Crop issues, irrigation water problems, or fertilizer availability.</p>
+                </div>
+                <div class="card">
+                    <h3>📝 Other</h3>
+                    <p>Any other civic problems not listed above.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="grid-2col" style="gap: 2rem;">
+                <!-- Notice Board -->
+                <div class="card">
+                    <h2>Notice Board</h2>
+                    <div class="notice-item">
+                        <p><strong>Panchayat Meeting:</strong> Monthly meeting on upcoming Sunday.</p>
+                        <span class="notice-date">Date: 25 Oct 2025</span>
+                    </div>
+                    <div class="notice-item">
+                        <p><strong>Health Camp:</strong> Free eye checkup at village school.</p>
+                        <span class="notice-date">Date: 12 Nov 2025</span>
+                    </div>
+                    <div class="notice-item">
+                        <p><strong>Road Work:</strong> Main road repair starts next week.</p>
+                        <span class="notice-date">Date: 18 Nov 2025</span>
+                    </div>
+                    <div class="notice-item">
+                        <p><strong>Water Supply:</strong> Maintenance scheduled for tomorrow.</p>
+                        <span class="notice-date">Date: 20 Nov 2025</span>
+                    </div>
+                </div>
+
+                <!-- How It Works -->
+                <div class="card">
+                    <h2>How It Works</h2>
+                    <div style="margin-top: 1rem;">
+                        <p><strong>Step 1:</strong> Click on 'File Complaint Now'.</p>
+                        <p><strong>Step 2:</strong> Fill in your details and the problem description.</p>
+                        <p><strong>Step 3:</strong> Note down your generated Complaint ID.</p>
+                        <p><strong>Step 4:</strong> Track the status anytime on the 'Track Complaints' page.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p></p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

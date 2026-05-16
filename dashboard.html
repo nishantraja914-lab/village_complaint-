@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Village Complaint Portal | Admin Dashboard</title>
+    <link rel="icon" href="icon.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-content">
+            <a href="dashboard.html" class="logo">
+                <img src="icon.jpg" alt="Logo" class="logo-img">
+                Gram Shikayat Admin
+            </a>
+            <ul class="nav-links">
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="#" id="logoutBtn" style="color: #ef4444;">Logout</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="container" style="margin-top: 3rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+            <h2 class="section-title" style="margin: 0;">Sarpanch Dashboard</h2>
+            <div id="adminWelcome">Welcome, Sarpanch</div>
+        </div>
+        
+        <div class="stats-grid" style="margin-top: 0; margin-bottom: 2rem;">
+            <div class="stat-card">
+                <h3>Total Complaints</h3>
+                <div class="number" id="dashTotal">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Resolved</h3>
+                <div class="number" id="dashResolved">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <div class="number" id="dashPending">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Escalated</h3>
+                <div class="number" id="dashEscalated" style="color: var(--status-escalated);">0</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3 style="margin-bottom: 1.5rem;">Manage Complaints</h3>
+            
+            <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                    <thead>
+                        <tr style="background-color: var(--bg-color); border-bottom: 2px solid var(--border-color);">
+                            <th style="padding: 1rem;">ID</th>
+                            <th style="padding: 1rem;">Date</th>
+                            <th style="padding: 1rem;">Category</th>
+                            <th style="padding: 1rem;">Priority</th>
+                            <th style="padding: 1rem;">Status</th>
+                            <th style="padding: 1rem;">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="dashboardList">
+                        <!-- Admin rows rendered here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p></p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>
+        // Check if admin is logged in
+        if (sessionStorage.getItem('isAdminLoggedIn') !== 'true') {
+            window.location.href = 'login.html';
+        }
+
+        document.getElementById('logoutBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            sessionStorage.removeItem('isAdminLoggedIn');
+            window.location.href = 'index.html';
+        });
+
+        // The app.js handles rendering the dashboard specific logic if the element exists
+    </script>
+</body>
+</html>

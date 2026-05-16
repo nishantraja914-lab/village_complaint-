@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Village Complaint Portal | Register Sarpanch</title>
+    <link rel="icon" href="icon.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <img src="icon.jpg" alt="Logo" class="logo-img">
+                Gram Shikayat
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="complaint.html">File Complaint</a></li>
+                <li><a href="track.html">Track Complaints</a></li>
+                <li><a href="contact.html">Contact Sarpanch</a></li>
+                <li><a href="login.html" class="active">Login</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="container" style="max-width: 600px; margin-top: 5rem; margin-bottom: 5rem;">
+        <div class="card" style="text-align: center;">
+            <h2 class="section-title" style="margin-top: 0; margin-bottom: 1rem;">Register Sarpanch</h2>
+            <p style="color: var(--text-light); margin-bottom: 2rem;">Setup the Admin Account for your Gram Panchayat</p>
+            
+            <form id="registerForm">
+                <div class="grid-2col" style="gap: 1.5rem; margin-bottom: 0;">
+                    <div class="form-group" style="text-align: left;">
+                        <label for="regName">Full Name</label>
+                        <input type="text" id="regName" class="form-control" placeholder="e.g. Shri Ramchandra Patil" required>
+                    </div>
+                    
+                    <div class="form-group" style="text-align: left;">
+                        <label for="regVillage">Village Name</label>
+                        <input type="text" id="regVillage" class="form-control" placeholder="e.g. Ralegan Siddhi" required>
+                    </div>
+                </div>
+
+                <div class="grid-2col" style="gap: 1.5rem; margin-bottom: 0;">
+                    <div class="form-group" style="text-align: left;">
+                        <label for="regUsername">Username / Phone Number</label>
+                        <input type="text" id="regUsername" class="form-control" placeholder="e.g. sarpanch" required>
+                    </div>
+                    
+                    <div class="form-group" style="text-align: left;">
+                        <label for="regPassword">Password</label>
+                        <input type="password" id="regPassword" class="form-control" placeholder="Create a password" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Register Account</button>
+            </form>
+            <p style="margin-top: 1.5rem; font-size: 0.875rem;">Already registered? <a href="login.html" style="color: var(--primary-color);">Login Here</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p></p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

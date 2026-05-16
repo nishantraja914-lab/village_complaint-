@@ -1,0 +1,470 @@
+
+
+
+MICRO PROJECT REPORT
+on
+
+Village Complaint Portal
+(Gram Shikayat Portal — ग्राम शिकायत पोर्टल)
+
+
+Project Details
+
+Project Title
+Village Complaint Portal (Gram Shikayat Portal)
+Subject
+Web Technology / Internet Programming (22519)
+Branch
+Computer Engineering / Information Technology
+Semester
+Third / Fourth Semester
+Academic Year
+2025 – 2026
+Submitted To
+Department of Computer Engineering
+Institute Name
+[Your College Name Here]
+Student Name(s)
+[Student Name] — Roll No: [XXXX]
+Guide Teacher
+[Teacher Name]
+
+
+Submitted in partial fulfillment of the requirements for the Diploma / B.Tech Programme
+Maharashtra State Board of Technical Education (MSBTE)
+
+Index
+
+Sr.
+Chapter / Section Title
+Page No.
+Status
+1
+Abstract
+3
+Completed
+2
+Introduction
+4
+Completed
+3
+Problem Statement
+5
+Completed
+4
+Objectives
+6
+Completed
+5
+Methodology
+7
+Completed
+6
+Tools & Technologies Used
+8
+Completed
+7
+Website Pages Description
+9
+Completed
+8
+HTML & CSS Code Overview
+10
+Completed
+9
+Testing
+11
+Completed
+10
+Results & Output
+12
+Completed
+11
+Conclusion
+13
+Completed
+12
+Future Scope
+14
+Completed
+13
+References
+15
+Completed
+
+1. Abstract
+
+This micro project presents the design and development of a Village Complaint Portal (Gram Shikayat Portal) — a multi-page static website that enables villagers to register their complaints about local problems directly to the Sarpanch (Head of Village). The website is built using HTML5, CSS3, and JavaScript and consists of four pages: Home, File Complaint, Track Complaints, and Contact Sarpanch.
+
+The portal provides a digital platform that eliminates the need for villagers to physically visit the Panchayat office for every issue. Complaints are stored locally using the browser's localStorage API, allowing users to track complaint status, search by complaint ID, and filter by category. The project demonstrates fundamental web development skills and addresses a real-world rural governance problem.
+
+2. Introduction
+
+India has approximately 6.4 lakh villages, each governed by a Gram Panchayat headed by a Sarpanch. Villagers frequently face problems related to water supply, electricity, roads, sanitation, and many other civic issues. Currently, the only way for a villager to raise a complaint is to visit the Panchayat office in person, which is time-consuming, inconvenient, and often results in complaints being lost or ignored.
+
+This project aims to solve this problem by creating a simple, mobile-friendly Village Complaint Portal that can be accessed from any smartphone or computer. The portal allows any villager to submit a complaint online, receive a unique Complaint ID, and track the status of their complaint at any time. The Sarpanch can view all received complaints and update their status.
+
+2.1 Background
+Rural digital infrastructure has improved significantly in recent years. Government initiatives like BharatNet and PM-WANI have brought internet connectivity to many villages. However, digital tools for local governance remain scarce. This project leverages basic web technologies to create a low-cost, easy-to-use solution for rural complaint management.
+
+2.2 Scope of the Project
+	•	Any Gram Panchayat in India can use this website with minor customization.
+	•	Covers complaint filing, tracking, filtering, and contact information.
+	•	Built with only HTML, CSS, and JavaScript — no server or database required.
+	•	Can be extended in the future with a backend (PHP/Node.js) and real database.
+	•	Useful for B.Tech/Diploma web technology curriculum demonstrations.
+
+3. Problem Statement
+
+"In rural villages, citizens face numerous civic problems such as broken roads, water supply failures, electricity outages, and poor sanitation. However, there is no formal digital mechanism for villagers to register these complaints with the Sarpanch. Complaints made verbally are often forgotten or unrecorded. This micro project proposes a Village Complaint Portal — a web-based system where any villager can submit, track, and follow up on complaints registered with the Head of Village (Sarpanch) through a simple online interface."
+
+
+3.1 Existing Problem
+	•	Villagers must physically visit the Panchayat office to report issues.
+	•	No record-keeping system for complaints — verbal complaints are forgotten.
+	•	No way to track whether a complaint has been addressed or not.
+	•	Sarpanch has no centralized view of all village problems.
+	•	Urgent issues like broken water supply or electricity outages take too long to resolve.
+
+3.2 Proposed Solution
+	•	A website where any villager can file a complaint anytime, from their phone.
+	•	Each complaint gets a unique ID for easy follow-up and tracking.
+	•	Complaints are categorized by type and priority (Normal / Urgent / Emergency).
+	•	All complaints visible on a Track page with filter and search options.
+	•	Sarpanch contact details and emergency numbers available on the Contact page.
+
+4. Objectives
+
+4.1 Primary Objectives
+	•	To design and develop a user-friendly Village Complaint Portal website using HTML5, CSS3, and JavaScript.
+	•	To provide an online platform for villagers to register complaints about civic problems directly to the Sarpanch.
+	•	To generate a unique Complaint ID for each submission to enable easy tracking.
+	•	To display all village complaints with filtering options (Pending, Reviewing, Resolved).
+	•	To provide the Sarpanch's contact details and emergency numbers in an accessible format.
+
+4.2 Secondary Objectives
+	•	To apply and demonstrate practical knowledge of HTML5, CSS3, and JavaScript in a real-world scenario.
+	•	To build a mobile-responsive layout that works on smartphones without any app installation.
+	•	To use localStorage API for client-side data persistence without a backend server.
+	•	To implement form validation ensuring all required fields are filled before submission.
+	•	To create a professional design with a consistent green color theme representing nature and village.
+	•	To include a Notice Board on the Home page for village announcements.
+
+4.3 Expected Outcomes
+
+Expected Outcome
+Description
+Functional Website
+4-page working website with all features
+Complaint Filing
+Form with validation, ID generation, localStorage save
+Complaint Tracking
+Filter and search across all complaints
+Responsive Design
+Works on mobile and desktop browsers
+Professional UI
+Green-themed, clean, readable design
+No Backend Required
+Fully client-side, works offline after opening
+
+5. Methodology
+
+The project was developed following a structured approach based on the Web Development Life Cycle (WDLC), adapted for a small-scale static website project.
+
+Phase 1: Requirement Analysis
+The problem was identified and the requirements of the website were documented. The target users (villagers with basic smartphones) and the primary use case (complaint filing and tracking) were defined. The number of pages, key features, and content for each page were listed.
+
+Phase 2: System Design & Wireframing
+Rough wireframes (sketches) were drawn for each of the four pages. The website structure was planned as follows: a sticky header with navigation bar, main content area, and footer. The color scheme (dark green: #14532D) was chosen to represent the village/nature theme. Google Fonts (Poppins and Baloo 2) were selected for a modern, readable look.
+
+Phase 3: Content Preparation
+All text content was prepared including the welcome message, categories list, notice board items, form fields, sample complaint data, and Sarpanch contact details. Placeholder data was created for demonstration purposes.
+
+Phase 4: Implementation (Coding)
+The website was coded in the following order:
+	•	style.css — Complete stylesheet with CSS variables, layout, cards, forms, badges, and responsive rules.
+	•	index.html — Home page with hero banner, statistics grid, category grid, notice board, and how-it-works section.
+	•	complaint.html — Complaint filing page with a full form including validation and success message.
+	•	track.html — Complaint tracking page with filter buttons, search by ID, statistics, and complaint cards.
+	•	contact.html — Sarpanch contact page with profile card, emergency numbers, and CTA button.
+
+Phase 5: Testing & Debugging
+Each page was tested on Google Chrome and Mozilla Firefox. Navigation links, form validation, localStorage saving/loading, filter buttons, and search functionality were all tested and verified. Responsive behaviour on mobile screen sizes was also checked.
+
+Phase 6: Documentation
+The project report was prepared documenting all phases, tools, code overview, testing results, and conclusions.
+
+6. Tools & Technologies Used
+
+Technology
+Version / Details
+Purpose in Project
+HTML5
+HTML 5.0
+Page structure and content markup
+CSS3
+CSS Level 3
+Styling, layout, responsive design
+JavaScript
+ES6+
+Form validation, localStorage, filtering
+localStorage
+Browser API
+Client-side complaint data storage
+Google Fonts
+Poppins + Baloo 2
+Typography for professional look
+VS Code
+1.88+
+Code editor for writing HTML/CSS/JS
+Google Chrome
+Latest
+Primary browser for testing
+Firefox
+Latest
+Cross-browser compatibility testing
+Git (optional)
+Any
+Version control during development
+
+
+6.1 Why No Backend?
+For the purpose of this micro project, a backend server (PHP, Node.js) and database (MySQL) were not used. Instead, the browser's built-in localStorage API was used to save and retrieve complaint data. This makes the project easy to run on any computer simply by opening the HTML files — no server setup required.
+
+7. Website Pages Description
+
+7.1 Home Page (index.html)
+	•	Hero Banner: A full-width green banner with project title, description, and a 'File Complaint' button.
+	•	Statistics Grid: Displays total complaints, resolved complaints, and pending complaints as metric cards.
+	•	Category Grid: Shows 8 complaint categories (Water, Electricity, Road, Sanitation, etc.) in a 2-column grid.
+	•	Notice Board: Displays recent village announcements with dates (e.g., road work, health camps).
+	•	How It Works: A 4-step visual guide explaining the complaint filing process to new users.
+
+7.2 File Complaint Page (complaint.html)
+	•	Personal Details Section: Input fields for Full Name, Mobile Number, Village/Ward, and Aadhaar (optional).
+	•	Complaint Details Section: Dropdown for category and priority, text field for exact location, and description textarea.
+	•	Declaration Checkbox: User must agree to a declaration that information is true before submitting.
+	•	Form Validation: JavaScript validates all required fields and alerts if any are missing.
+	•	Success Message: After submission, a green success box appears showing the auto-generated Complaint ID.
+	•	Data Storage: Complaint data is saved to localStorage so it appears on the Track page.
+
+7.3 Track Complaints Page (track.html)
+	•	Statistics Cards: Total, resolved, and pending counts calculated dynamically from all stored complaints.
+	•	Search Bar: Villager can type a Complaint ID (e.g. VIL-003) to find a specific complaint.
+	•	Filter Buttons: Four filter options — All, Pending, Reviewing, Resolved — to narrow down the list.
+	•	Complaint Cards: Each card shows complaint ID, category, name, ward, date, priority tag, description, and status badge.
+	•	Color Coding: Left border color indicates status — amber for Pending, blue for Reviewing, green for Resolved.
+
+7.4 Contact Sarpanch Page (contact.html)
+	•	Sarpanch Profile Card: Photo placeholder, name, designation, availability status, phone, email, and office hours.
+	•	Village Secretary Card: Contact details for the Gram Sevak / Village Secretary.
+	•	Emergency Contacts: Police (100), Ambulance (108), Fire Brigade (101), and Primary Health Centre.
+	•	Office Location: Placeholder map area showing Panchayat Bhavan address.
+	•	CTA Button: A prominent 'File a Complaint Online' button linking back to complaint.html.
+
+8. HTML & CSS Code Overview
+
+8.1 File Structure
+
+File Name
+Description
+index.html
+Home page — hero, stats, categories, notice board
+complaint.html
+Complaint filing form with validation and success message
+track.html
+Complaint tracking with filter, search, and complaint cards
+contact.html
+Sarpanch profile, emergency contacts, office details
+style.css
+Complete shared stylesheet used by all 4 pages
+
+
+8.2 CSS Architecture
+The stylesheet (style.css) is organized using CSS Custom Properties (variables) for consistent theming. The key design decisions include:
+	•	CSS Variables: All colors, shadows, and border-radius values defined at :root level for easy customization.
+	•	Sticky Header: The site header uses position: sticky so it remains visible while scrolling.
+	•	Card Layout: Complaint cards and info cards use a consistent white background, 1px border, and subtle shadow.
+	•	Responsive Grid: CSS Grid with repeat(auto-fit, minmax(...)) for category and stats grids.
+	•	Form Styling: Inputs have focus states with green border and box-shadow for accessibility feedback.
+	•	Badge System: Status badges (.badge-pending, .badge-resolved, .badge-reviewing) use semantic colors.
+
+8.3 JavaScript Functionality
+	•	Form Validation: Checks all required fields and shows alert messages for missing data.
+	•	Complaint ID Generation: Auto-increments counter stored in localStorage (format: VIL-001, VIL-002...).
+	•	localStorage Save/Load: New complaints are saved as JSON in localStorage and loaded on the Track page.
+	•	Filter Function: filterComplaints() function filters the complaint array by status and re-renders the list.
+	•	Search Function: searchById() filters complaints by matching Complaint ID substring.
+	•	Dynamic Rendering: renderList() function builds complaint card HTML dynamically using template literals.
+
+9. Testing
+
+The following test cases were executed to verify that all features of the Village Complaint Portal work correctly:
+
+No.
+Test Case
+Expected Result
+Actual Result
+Status
+1
+Navigation links between pages
+All pages open correctly
+All pages open
+Pass
+2
+Submit form with all fields filled
+Complaint saved, success msg shown
+Works correctly
+Pass
+3
+Submit form with missing fields
+Validation alert appears
+Alert shown
+Pass
+4
+Complaint ID auto-generation
+VIL-001, VIL-002 format
+IDs generated
+Pass
+5
+Complaint saved to localStorage
+Data persists on page refresh
+Data persists
+Pass
+6
+Filter by Pending on track page
+Only pending complaints shown
+Filter works
+Pass
+7
+Filter by Resolved
+Only resolved complaints shown
+Filter works
+Pass
+8
+Search by Complaint ID
+Matching complaint shown
+Search works
+Pass
+9
+Declaration checkbox required
+Cannot submit without checkbox
+Blocked correctly
+Pass
+10
+Mobile responsive layout
+Layout adjusts on small screens
+Responsive OK
+Pass
+11
+Cross-browser: Chrome
+All features work on Chrome
+Works fine
+Pass
+12
+Cross-browser: Firefox
+All features work on Firefox
+Works fine
+Pass
+13
+CSS consistent across all pages
+Same header, nav, footer on all
+Consistent design
+Pass
+14
+Emergency contacts visible
+100, 108, 101 shown on contact pg.
+Numbers shown
+Pass
+
+All 14 test cases passed successfully. No critical bugs were found during testing.
+
+10. Results & Output
+
+The Village Complaint Portal was successfully designed, developed, and tested. The final result is a fully functional 4-page static website with the following features working correctly:
+
+10.1 Home Page Output
+	•	Professional green-themed hero banner with a 'File Complaint Now' call-to-action button.
+	•	Dynamic statistics section showing total, resolved, and pending complaint counts.
+	•	8 complaint categories displayed in a clean 2-column grid layout.
+	•	Notice board with 4 village announcements with dates.
+	•	4-step 'How It Works' guide for first-time users.
+
+10.2 Complaint Filing Page Output
+	•	Complete form with 8 input fields organized in a 2-column layout.
+	•	Real-time form validation preventing empty submissions.
+	•	Auto-generated Complaint IDs in VIL-001 format upon successful submission.
+	•	Success confirmation box displayed after complaint is saved.
+	•	Complaint data stored in localStorage for persistence across page reloads.
+
+10.3 Track Complaints Page Output
+	•	Statistics cards showing updated counts after new complaints are filed.
+	•	Functional search bar for finding complaints by ID.
+	•	Filter buttons that correctly filter complaints by Pending, Reviewing, and Resolved status.
+	•	Color-coded complaint cards (amber, blue, green left border) for quick visual identification.
+	•	Priority tags (Normal, Urgent, Emergency) displayed on each complaint card.
+
+10.4 Contact Page Output
+	•	Sarpanch profile card with avatar, name, designation, phone, email, and office hours.
+	•	Village Secretary contact details with name and phone number.
+	•	All emergency numbers (100, 108, 101) clearly displayed with icons.
+	•	Office location placeholder with Panchayat Bhavan address.
+
+11. Conclusion
+
+This micro project successfully demonstrates the development of a Village Complaint Portal (Gram Shikayat Portal) using HTML5, CSS3, and JavaScript. The project addressed a real-world problem faced by millions of villagers in India — the lack of a formal digital channel for reporting civic problems to their local Sarpanch.
+
+Through this project, the following skills were learned and demonstrated:
+	•	Designing and developing a multi-page website with a consistent navigation structure and shared stylesheet.
+	•	Using CSS Custom Properties (variables) to maintain a coherent design theme across all pages.
+	•	Implementing JavaScript form validation to ensure data quality before submission.
+	•	Using the localStorage API for client-side data persistence without a backend server.
+	•	Building dynamic UI components like filterable complaint lists and searchable data using vanilla JavaScript.
+	•	Creating a mobile-responsive layout using CSS Grid and flexbox.
+	•	Following a structured development process from requirement analysis to testing and documentation.
+
+The portal achieved all its stated objectives and all 14 test cases passed. The website is ready to be used by any Gram Panchayat with minimal customization. This project provided a strong foundation in frontend web development and a clear understanding of how technology can be applied to solve practical civic problems in rural India.
+
+12. Future Scope
+
+The current version of the Village Complaint Portal is a static frontend-only website. It can be significantly enhanced in the future with the following additions:
+
+Enhancement
+Description
+Backend Integration
+Add PHP or Node.js backend with MySQL database for real data storage.
+SMS Notification
+Send SMS to villager's mobile when complaint status is updated (Twilio API).
+Admin/Sarpanch Login
+Secure login for Sarpanch to manage and update complaint statuses.
+Multi-Language Support
+Add Hindi and regional language support for non-English speaking users.
+Google Maps Integration
+Embed real Google Maps to show the location of each complaint.
+Photo Upload
+Allow villagers to attach photos of the problem to the complaint.
+Hosting on GitHub Pages
+Deploy the website online for free using GitHub Pages or Netlify.
+PWA (Offline App)
+Convert to Progressive Web App so villagers can use it without internet.
+Analytics Dashboard
+Add a Sarpanch dashboard with charts showing complaint trends by category.
+
+13. References
+
+	•	W3Schools — HTML5 Tutorial: https://www.w3schools.com/html/
+	•	W3Schools — CSS3 Tutorial: https://www.w3schools.com/css/
+	•	W3Schools — JavaScript Tutorial: https://www.w3schools.com/js/
+	•	MDN Web Docs — HTML Reference: https://developer.mozilla.org/en-US/docs/Web/HTML
+	•	MDN Web Docs — CSS Reference: https://developer.mozilla.org/en-US/docs/Web/CSS
+	•	MDN Web Docs — localStorage API: https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
+	•	Google Fonts — Poppins & Baloo 2: https://fonts.google.com/
+	•	Duckett, J. (2011). HTML & CSS: Design and Build Websites. Wiley Publications.
+	•	MSBTE Curriculum for Web Technology (22519), 2023–24.
+	•	Government of India — Gram Panchayat Portal: https://egramswaraj.gov.in/
+
+
+
+____________________________       ____________________________
+Student Signature                              Guide Teacher Signature
+Date: _______________                          Date: _______________
