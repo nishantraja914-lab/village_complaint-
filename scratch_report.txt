@@ -450,21 +450,6 @@ Convert to Progressive Web App so villagers can use it without internet.
 Analytics Dashboard
 Add a Sarpanch dashboard with charts showing complaint trends by category.
 
-13. References
-
-	•	W3Schools — HTML5 Tutorial: https://www.w3schools.com/html/
-	•	W3Schools — CSS3 Tutorial: https://www.w3schools.com/css/
-	•	W3Schools — JavaScript Tutorial: https://www.w3schools.com/js/
-	•	MDN Web Docs — HTML Reference: https://developer.mozilla.org/en-US/docs/Web/HTML
-	•	MDN Web Docs — CSS Reference: https://developer.mozilla.org/en-US/docs/Web/CSS
-	•	MDN Web Docs — localStorage API: https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
-	•	Google Fonts — Poppins & Baloo 2: https://fonts.google.com/
-	•	Duckett, J. (2011). HTML & CSS: Design and Build Websites. Wiley Publications.
-	•	MSBTE Curriculum for Web Technology (22519), 2023–24.
-	•	Government of India — Gram Panchayat Portal: https://egramswaraj.gov.in/
-
-
-
 ____________________________       ____________________________
 Student Signature                              Guide Teacher Signature
 Date: _______________                          Date: _______________
